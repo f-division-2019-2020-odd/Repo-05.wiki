@@ -1,5 +1,5 @@
 # Fav Movies
-|Mvies|Release Date|Ratings|
+|Movies|Release Date|Ratings|
 |--|--|--|
 |Tangled|2010|4.5/5|
 |Up|2015|3/5|
