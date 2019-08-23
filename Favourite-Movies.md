@@ -6,4 +6,4 @@
 * Kabir Singh
 * Super 30
 
-**Description**:- We like these because they give us a sign  of corruption in India
+**Description**:- We like these because they are related to the democratic rule in our country 
