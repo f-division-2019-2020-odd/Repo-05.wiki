@@ -17,3 +17,4 @@ Mixing unit consists of mixing container and blades. The mixing container is mad
 
 
 ### Image
+![mixing](https://github.com/f-division-2019-2020-odd/Repo-05/blob/master/20191125_164101.jpg)
